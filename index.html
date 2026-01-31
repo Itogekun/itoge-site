@@ -2,131 +2,167 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="有限会社イトゲ興業｜製造請負業務と人材派遣で現場を支える会社" />
   <title>有限会社イトゲ興業</title>
-  <meta name="description" content="有限会社イトゲ興業の公式サイト。〇〇加工・〇〇製作などに対応しています。" />
   <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #111; }
-    a { color: inherit; text-decoration: none; }
-    .container { width: min(1100px, 100%); margin: 0 auto; padding: 24px; }
-
-    /* 横幅MAXのヒーロー */
-    .hero {
-      width: 100%;
-      background: linear-gradient(120deg, #0b1f3a, #1b3b66);
-      color: #fff;
-      padding: 72px 0;
+    :root{
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --text:#1f2937;
+      --muted:#4b5563;
+      --brand:#2563eb; /* 明るいブルー */
+      --line:rgba(0,0,0,.1);
+      --radius:16px;
+      --max:900px;
     }
-    .hero h1 { font-size: clamp(28px, 4vw, 44px); margin: 0 0 12px; }
-    .hero p { font-size: clamp(14px, 2vw, 18px); margin: 0 0 20px; opacity: .95; max-width: 52ch; }
-    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
-    .btn {
-      display: inline-block; padding: 12px 16px; border-radius: 10px;
-      background: #fff; color: #0b1f3a; font-weight: 700;
+    *{box-sizing:border-box;}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      color:var(--text);
+      background:var(--bg);
+      line-height:1.9;
     }
-    .btn.secondary { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.5); }
-
-    /* ナビ */
-    .topbar { position: sticky; top: 0; background: rgba(255,255,255,.95); backdrop-filter: blur(8px); border-bottom: 1px solid #eee; }
-    .topbar .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-    .nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; }
-    .brand { font-weight: 800; }
-
-    /* セクション */
-    section { padding: 32px 0; }
-    h2 { font-size: 20px; margin: 0 0 16px; }
-    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
-    .card { border: 1px solid #eee; border-radius: 14px; padding: 16px; background: #fff; }
-    .muted { color: #555; }
-    .kvs { display: grid; grid-template-columns: 160px 1fr; gap: 10px; }
-    @media (max-width: 640px) { .kvs { grid-template-columns: 1fr; } }
-    footer { padding: 28px 0; border-top: 1px solid #eee; color: #666; font-size: 13px; }
+    .container{width:min(var(--max),calc(100% - 32px));margin:auto;}
+    header{padding:48px 0 32px;text-align:center;}
+    h1{margin:0 0 10px;font-size:clamp(26px,4vw,38px);}    
+    h2{margin:0 0 12px;font-size:22px;}
+    p{margin:0 0 14px;color:var(--muted);}
+    section{margin-bottom:36px;}
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:24px;
+      box-shadow:0 10px 25px rgba(0,0,0,.05);
+    }
+    .tag{
+      display:inline-block;
+      font-weight:700;
+      color:#fff;
+      background:var(--brand);
+      padding:4px 12px;
+      border-radius:999px;
+      margin-bottom:12px;
+      font-size:13px;
+    }
+    footer{
+      border-top:1px solid var(--line);
+      padding:24px 0;
+      color:var(--muted);
+      font-size:14px;
+      text-align:center;
+    }
+    a{color:var(--brand);text-decoration:none;}
+    .contact p{margin-bottom:8px;}
   </style>
 </head>
 <body>
 
-  <div class="topbar">
+  <header>
     <div class="container">
-      <div class="brand">有限会社イトゲ興業</div>
-      <nav class="nav">
-        <a href="#services">事業内容</a>
-        <a href="#strengths">強み</a>
-        <a href="#company">会社概要</a>
-        <a href="#contact">お問い合わせ</a>
-      </nav>
-    </div>
-  </div>
-
-  <header class="hero">
-    <div class="container">
-      <h1>地域密着で〇〇に対応する町工場です</h1>
-      <p>〇〇加工・〇〇製作など、現場目線で柔軟に対応します。内容が固まっていない段階でもご相談ください。</p>
-      <div class="cta-row">
-        <a class="btn" href="tel:00000000000">電話する：00-0000-0000</a>
-        <a class="btn secondary" href="#contact">お問い合わせへ</a>
-      </div>
+      <h1>有限会社イトゲ興業</h1>
+      <p>採用情報｜正社員募集（ロボットのモーター部の組立）</p>
     </div>
   </header>
 
-  <main>
-    <section id="services">
-      <div class="container">
-        <h2>事業内容</h2>
-        <div class="grid">
-          <div class="card"><b>〇〇加工</b><div class="muted">小ロット・短納期のご相談にも対応します。</div></div>
-          <div class="card"><b>〇〇製作</b><div class="muted">図面ベースの製作、現場状況に合わせた対応。</div></div>
-          <div class="card"><b>現場対応</b><div class="muted">まずは状況を伺い、最適な進め方をご提案します。</div></div>
-        </div>
-      </div>
+  <main class="container">
+
+    <!-- 正社員募集メッセージ -->
+    <section class="card" style="text-align:center;">
+      <span class="tag">Recruit</span>
+      <h2>正社員 募集</h2>
+      <p style="font-size:17px; font-weight:600;">
+        <strong>未経験の方、大歓迎。</strong><br>
+        簡単な組立作業から、丁寧にお教えします。
+      </p>
+      <p>
+        当社は年齢層の幅が広く、定着率のよい会社です。<br>
+        「不器用で覚えが遅いかも…」と不安な方でも、
+        できるようになるまでしっかりサポートします。
+      </p>
+      <p style="margin-bottom:0;">工場見学も可能です。まずはお気軽にお電話ください。</p>
     </section>
 
-    <section id="strengths">
-      <div class="container">
-        <h2>当社の強み</h2>
-        <div class="grid">
-          <div class="card"><b>柔軟な対応</b><div class="muted">小規模だからこそ小回りが利きます。</div></div>
-          <div class="card"><b>現場目線の提案</b><div class="muted">使い勝手・施工性も踏まえて考えます。</div></div>
-          <div class="card"><b>誠実な品質</b><div class="muted">一つひとつ丁寧に仕上げます。</div></div>
-        </div>
-      </div>
+    <!-- 仕事内容 -->
+    <section class="card" style="text-align:center;">
+      <span class="tag">Work</span>
+      <h2>仕事内容</h2>
+      <p>ロボットの関節（モーター部）の簡単な組立作業です。</p>
+      <p>・ピンの差込み</p>
+      <p>・部品の装着</p>
+      <p>・基本は一人作業（慣れるまで丁寧に指導）</p>
+      <p style="font-size:14px; color:var(--muted); margin-bottom:0;">※変更範囲：変更なし</p>
     </section>
 
-    <section id="company">
-      <div class="container">
-        <h2>会社概要</h2>
-        <div class="card">
-          <div class="kvs">
-            <div class="muted">会社名</div><div>有限会社イトゲ興業</div>
-            <div class="muted">所在地</div><div>大阪府〇〇市〇〇町</div>
-            <div class="muted">営業時間</div><div>平日 9:00-18:00</div>
-            <div class="muted">電話</div><div>00-0000-0000</div>
-            <div class="muted">メール</div><div>info@example.com</div>
-          </div>
-        </div>
-      </div>
+    <!-- 条件（給与・休日など） -->
+    <section class="card" style="text-align:center;">
+      <span class="tag">Condition</span>
+      <h2>待遇・勤務</h2>
+      <p><strong>月給：</strong>215,000円〜265,000円（手当含む）</p>
+      <p><strong>通勤手当：</strong>上限 14,000円／月（実費支給）</p>
+      <p><strong>賞与：</strong>年2回（前年度実績：計1.50ヶ月分）</p>
+      <p><strong>昇給：</strong>あり（前年度実績あり）</p>
+      <hr style="border:none;border-top:1px solid var(--line);margin:14px 0;">
+      <p><strong>勤務時間：</strong>交替制（シフト）</p>
+      <p>① 8:15〜16:45　② 16:45〜0:55（休憩60分）</p>
+      <p style="font-size:14px; color:var(--muted);">※夜勤：月10回程度／交代手当あり（1回500円）</p>
+      <hr style="border:none;border-top:1px solid var(--line);margin:14px 0;">
+      <p><strong>休日：</strong>土日ほか（週休2日・毎週）</p>
+      <p><strong>年間休日：</strong>125日</p>
+      <p style="font-size:14px; color:var(--muted); margin-bottom:0;">※6ヶ月経過後の年次有給休暇：10日</p>
     </section>
 
-    <section id="contact">
-      <div class="container">
-        <h2>お問い合わせ</h2>
-        <div class="card">
-          <p style="margin-top:0">内容が固まっていなくても大丈夫です。まずはお気軽にご相談ください。</p>
-          <div class="cta-row">
-            <a class="btn" href="tel:00000000000">電話：00-0000-0000</a>
-            <a class="btn secondary" href="mailto:info@example.com">メール：info@example.com</a>
-          </div>
-        </div>
-      </div>
+    <!-- 応募条件 -->
+    <section class="card" style="text-align:center;">
+      <span class="tag">Requirement</span>
+      <h2>応募条件</h2>
+      <p>学歴・経験・資格：不問</p>
+      <p>年齢：18歳〜64歳（深夜業務があるため／定年65歳）</p>
+      <p style="margin-bottom:0;">採用人数：2名／面接1回（随時）</p>
     </section>
+
+    <!-- みんなの写真 -->
+    <section class="card" style="text-align:center;">
+      <span class="tag">Team</span>
+      <h2>現場で働く、私たち</h2>
+      <p>※写真は後ほど差し替え可能です</p>
+      <img src="assets/team.jpg" alt="イトゲ興業 メンバー" style="width:100%; max-width:680px; border-radius:12px; margin-top:12px;" />
+    </section>
+
+    <!-- 応募方法（ハローワーク） -->
+    <section class="card" style="text-align:center;">
+      <span class="tag">How to Apply</span>
+      <h2>応募方法</h2>
+      <p>ハローワークの紹介状と履歴書（写真貼付）をご用意ください。</p>
+      <p><strong>求人番号：</strong>24030-00826561</p>
+      <p style="margin-bottom:0; font-size:14px; color:var(--muted);">
+        詳細は <a href="https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&fullPart=1&kJKbn=1&kJNo=2403000826561" target="_blank" rel="noopener">求人票（公式）</a> をご確認ください。
+      </p>
+    </section>
+
+    <!-- お問い合わせ（電話） -->
+    <section class="card contact" style="text-align:center;">
+      <span class="tag">Contact</span>
+      <h2>お問い合わせ</h2>
+      <p style="font-size:22px; font-weight:900; margin-bottom:6px;">
+        📞 <a href="tel:09015662645">090-1566-2645</a>
+      </p>
+      <p style="font-size:14px; color:var(--muted);">担当：代表取締役　糸毛 照幸</p>
+      <p style="font-size:14px; color:var(--muted); margin-bottom:0;">受付時間：平日 9:00〜18:00</p>
+    </section>
+
   </main>
 
   <footer>
     <div class="container">
-      © <span id="y">2026</span> 有限会社イトゲ興業
+      © <span id="y"></span> 有限会社イトゲ興業
     </div>
   </footer>
 
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
